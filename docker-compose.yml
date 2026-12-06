@@ -1,0 +1,16 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: inkwell-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - inkwell_mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+volumes:
+  inkwell_mongo_data:

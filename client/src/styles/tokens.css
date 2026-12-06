@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{font-family:Inter,system-ui,sans-serif;color-scheme:light;--paper:#f8f7f3;--surface:#fffefa;--ink:#26251f;--muted:#77766f;--line:#e8e5dc;--accent:#a94f36;--accent-hover:#8f402c;--focus:#bd705b;--soft:#f0eee7}
+.dark{color-scheme:dark;--paper:#191a18;--surface:#222320;--ink:#eeece5;--muted:#aaa99f;--line:#393a35;--accent:#d58a70;--accent-hover:#e4a18a;--focus:#e4a18a;--soft:#2b2c28}
+*{box-sizing:border-box}html{background:var(--paper)}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}button:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:3px}::selection{background:color-mix(in srgb,var(--accent) 20%,transparent)}
