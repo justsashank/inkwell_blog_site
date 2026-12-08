@@ -15,11 +15,27 @@ export function cleanContent(node: TiptapNode): TiptapNode {
     if (node.type === 'orderedList' && Number.isInteger(node.attrs.start)) attrs.start = Number(node.attrs.start);
     if (Object.keys(attrs).length) result.attrs = attrs;
   }
+<<<<<<< HEAD
   if (node.marks) result.marks = node.marks.flatMap(mark => {
     if (!allowedMarks.has(mark.type)) return [];
     if (mark.type === 'link') { const href = safeHref(mark.attrs?.href); return href ? [{ type: 'link', attrs: { href } }] : []; }
     return [{ type: mark.type }];
   });
+=======
+  if (node.marks) {
+    const marks: NonNullable<TiptapNode['marks']> = [];
+    for (const mark of node.marks) {
+      if (!allowedMarks.has(mark.type)) continue;
+      if (mark.type === 'link') {
+        const href = safeHref(mark.attrs?.href);
+        if (href) marks.push({ type: 'link', attrs: { href } });
+      } else {
+        marks.push({ type: mark.type });
+      }
+    }
+    result.marks = marks;
+  }
+>>>>>>> 5fff9de (Update existing project files)
   if (node.content) result.content = node.content.map(child => cleanContent(child as TiptapNode));
   return result;
 }

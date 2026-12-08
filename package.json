@@ -2,7 +2,15 @@
   "name": "inkwell",
   "private": true,
   "version": "1.0.0",
+<<<<<<< HEAD
   "workspaces": ["shared", "server", "client"],
+=======
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+>>>>>>> 5fff9de (Update existing project files)
   "scripts": {
     "predev": "npm run build --workspace shared",
     "dev": "concurrently -k -n server,client -c blue,magenta \"npm:dev:server\" \"npm:dev:client\"",
@@ -10,9 +18,39 @@
     "dev:client": "npm --workspace client run dev",
     "build": "npm run build --workspace shared && npm run build --workspace server && npm run build --workspace client",
     "test": "npm run test --workspace server && npm run test --workspace client",
+<<<<<<< HEAD
     "lint": "npm run lint --workspace server && npm run lint --workspace client",
     "seed": "npm --workspace server run seed"
   },
   "devDependencies": {"concurrently":"^9.1.2","typescript":"^5.7.3"},
   "engines": {"node": ">=20.11"}
+=======
+    "lint": "eslint \"client/src/**/*.{ts,tsx}\" \"server/src/**/*.ts\" \"shared/src/**/*.ts\"",
+    "seed": "npm --workspace server run seed",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,css,md,yml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,json,css,md,yml}\"",
+    "test:e2e": "playwright test",
+    "prepare": "husky",
+    "pretest": "npm run build --workspace shared"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3",
+    "prettier": "^3.4.2",
+    "typescript-eslint": "^8.18.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.2.11",
+    "@playwright/test": "^1.49.1",
+    "eslint": "^9.17.0"
+  },
+  "engines": {
+    "node": "22.x",
+    "npm": ">=10"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,json,css,md,yml}": [
+      "prettier --write"
+    ]
+  }
+>>>>>>> 5fff9de (Update existing project files)
 }

@@ -1,0 +1,3 @@
+export type Author = { _id?: string; id?: string; username: string; displayName: string; avatarUrl?: string; bio?: string; links?: string[]; followersCount?: number; followingCount?: number };
+export type ContentNode = { type?: string; text?: string; attrs?: Record<string, unknown>; marks?: Array<{ type: string; attrs?: Record<string, unknown> }>; content?: ContentNode[] };
+export type Post = { _id?: string; id: string; title: string; slug: string; excerpt: string; content: ContentNode; coverImage?: string; tags: string[]; status: string; publishedAt?: string; readTime: number; likesCount: number; commentsCount: number; author: Author; createdAt: string; updatedAt?: string };

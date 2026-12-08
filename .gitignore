@@ -5,3 +5,9 @@ dist
 coverage
 .playwright
 .DS_Store
+<<<<<<< HEAD
+=======
+playwright-report
+test-results
+.vite
+>>>>>>> 5fff9de (Update existing project files)

@@ -15,7 +15,11 @@ const cookieOptions = () => ({ httpOnly: true, secure: env.NODE_ENV === 'product
 const hash = (value: string) => createHash('sha256').update(value).digest('hex');
 const accessToken = (id: string) => jwt.sign({}, env.JWT_ACCESS_SECRET, { subject: id, expiresIn: env.ACCESS_TOKEN_TTL as jwt.SignOptions['expiresIn'] });
 const refreshToken = () => randomBytes(48).toString('base64url');
+<<<<<<< HEAD
 const publicUser = (user: { id: string; username: string; email: string; displayName: string; avatarUrl?: string; bio?: string }) => ({ id: user.id, username: user.username, email: user.email, displayName: user.displayName, avatarUrl: user.avatarUrl ?? '', bio: user.bio ?? '' });
+=======
+const publicUser = (user: { id?: string; _id?: { toString(): string }; username: string; email: string; displayName: string; avatarUrl?: string; bio?: string; theme?: string }) => ({ id: user.id ?? user._id?.toString() ?? '', username: user.username, email: user.email, displayName: user.displayName, avatarUrl: user.avatarUrl ?? '', bio: user.bio ?? '', theme: user.theme ?? 'system' });
+>>>>>>> 5fff9de (Update existing project files)
 
 authRouter.post('/register', asyncHandler(async (req, res) => {
   const input = registerSchema.parse(req.body);

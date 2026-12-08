@@ -2,7 +2,11 @@ import { Schema, model } from 'mongoose';
 const postSchema = new Schema({
   author: { type: Schema.Types.ObjectId, ref: 'User', required: true, index: true },
   title: { type: String, required: true, trim: true, maxlength: 160, default: '' },
+<<<<<<< HEAD
   slug: { type: String, required: true, unique: true, index: true },
+=======
+  slug: { type: String, required: true, unique: true },
+>>>>>>> 5fff9de (Update existing project files)
   excerpt: { type: String, default: '', maxlength: 320 },
   content: { type: Schema.Types.Mixed, required: true },
   coverImage: { type: String, default: '' },

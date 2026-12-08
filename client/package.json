@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
+<<<<<<< HEAD
     "test": "vitest run",
+=======
+    "test": "vitest run --environment jsdom",
+>>>>>>> 5fff9de (Update existing project files)
     "lint": "eslint src --ext .ts,.tsx"
   },
   "dependencies": {
@@ -25,7 +29,15 @@
     "@tiptap/react": "^2.11.5",
     "@tiptap/starter-kit": "^2.11.5",
     "@tiptap/extension-image": "^2.11.5",
+<<<<<<< HEAD
     "@tiptap/extension-link": "^2.11.5"
+=======
+    "@tiptap/extension-link": "^2.11.5",
+    "@radix-ui/react-dialog": "^1.1.4",
+    "@radix-ui/react-dropdown-menu": "^2.1.4",
+    "@radix-ui/react-tooltip": "^1.1.6",
+    "@radix-ui/react-tabs": "^1.1.2"
+>>>>>>> 5fff9de (Update existing project files)
   },
   "devDependencies": {
     "@types/react": "^18.3.18",
@@ -37,6 +49,13 @@
     "typescript": "^5.7.3",
     "vite": "^6.0.7",
     "vitest": "^2.1.8",
+<<<<<<< HEAD
     "postcss": "^8.4.49"
+=======
+    "postcss": "^8.4.49",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "jsdom": "^25.0.1"
+>>>>>>> 5fff9de (Update existing project files)
   }
 }

@@ -1,6 +1,91 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+<<<<<<< HEAD
 :root{font-family:Inter,system-ui,sans-serif;color-scheme:light;--paper:#f8f7f3;--surface:#fffefa;--ink:#26251f;--muted:#77766f;--line:#e8e5dc;--accent:#a94f36;--accent-hover:#8f402c;--focus:#bd705b;--soft:#f0eee7}
 .dark{color-scheme:dark;--paper:#191a18;--surface:#222320;--ink:#eeece5;--muted:#aaa99f;--line:#393a35;--accent:#d58a70;--accent-hover:#e4a18a;--focus:#e4a18a;--soft:#2b2c28}
 *{box-sizing:border-box}html{background:var(--paper)}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}button:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:3px}::selection{background:color-mix(in srgb,var(--accent) 20%,transparent)}
+=======
+
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-subtle: #f8faf8;
+  --surface-botanical: #e4f0e8;
+  --surface-hover: #eff6f1;
+  --ink: #171b18;
+  --muted: #737b75;
+  --muted-light: #969e98;
+  --line: #e8ece9;
+  --line-green: #d8e7dc;
+  --soft: #f8faf8;
+  --accent: #123d2d;
+  --accent-hover: #246448;
+  --accent-secondary: #387a58;
+  --accent-muted: #72a887;
+  --accent-wash: #e4f0e8;
+  --focus: #387a58;
+  --font-display: "Bodoni Moda", "Libre Baskerville", Georgia, serif;
+  --font-editorial: "Source Serif 4", Georgia, serif;
+  --font-ui: Inter, "Segoe UI", sans-serif;
+  --radius-sm: 7px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-soft: 0 12px 36px rgb(18 61 45 / 7%);
+  font-family: var(--font-ui);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+.dark {
+  color-scheme: dark;
+  --paper: #171d19;
+  --surface: #1d2721;
+  --surface-raised: #222d26;
+  --surface-subtle: #1d2721;
+  --surface-botanical: #263b2e;
+  --surface-hover: #2b4133;
+  --ink: #f0f4f0;
+  --muted: #b2bdb5;
+  --muted-light: #9ba99f;
+  --line: #354239;
+  --line-green: #3a5847;
+  --soft: #222d26;
+  --accent: #8dbb9a;
+  --accent-hover: #a7cfb1;
+  --accent-secondary: #a0c9aa;
+  --accent-muted: #72a887;
+  --accent-wash: #263b2e;
+  --focus: #a7cfb1;
+  --shadow-soft: 0 12px 36px rgb(0 0 0 / 24%);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); scroll-behavior: smooth; }
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+button, input, textarea { font: inherit; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+::selection { background: color-mix(in srgb, var(--accent-muted) 30%, transparent); }
+a { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+>>>>>>> 5fff9de (Update existing project files)

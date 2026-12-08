@@ -1,0 +1,126 @@
+{
+  "planHash": "7e1fd2327954783c88476dd0f7b9c2270cc796c40bb150f14c2e4bb7c4a04ab1",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-06T21:17:38.3440050Z",
+  "retryCount": 1,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "client-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E @inkwell/client@1.0.0 build\r\n\u003E tsc -b \u0026\u0026 vite build\r\n\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 1835 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32mindex.html                            \u001B[39m\u001B[1m\u001B[2m  0.80 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.46 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[35massets/index-DpLA8_nU.css             \u001B[39m\u001B[1m\u001B[2m 42.12 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   8.79 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/arrow-right-BhN5bHM2.js        \u001B[39m\u001B[1m\u001B[2m  0.34 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.27 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/book-open-BKyz11IR.js          \u001B[39m\u001B[1m\u001B[2m  0.46 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.31 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/refresh-cw-DQS4c8Js.js         \u001B[39m\u001B[1m\u001B[2m  0.50 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.33 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/useInfiniteQuery-C9g9R2Mv.js   \u001B[39m\u001B[1m\u001B[2m  1.20 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.52 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/NotFoundPage-DL9GVMWi.js       \u001B[39m\u001B[1m\u001B[2m  1.45 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.52 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/createLucideIcon-BRdnxkZK.js   \u001B[39m\u001B[1m\u001B[2m  1.58 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.66 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/useMutation-KHnBuzTz.js        \u001B[39m\u001B[1m\u001B[2m  3.17 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   1.28 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/BookmarksPage-DolEanRw.js      \u001B[39m\u001B[1m\u001B[2m  5.04 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   1.13 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/SearchPage-EBcySf_X.js         \u001B[39m\u001B[1m\u001B[2m  6.96 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   1.55 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/StoriesPage-BSZQbL4r.js        \u001B[39m\u001B[1m\u001B[2m  7.14 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   1.52 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/PasswordResetPage-0hNRR0uR.js  \u001B[39m\u001B[1m\u001B[2m  7.43 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   1.36 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/HomePage-22UuGq0T.js           \u001B[39m\u001B[1m\u001B[2m  7.55 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   1.60 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/NotificationsPage-Qe4ALJl1.js  \u001B[39m\u001B[1m\u001B[2m  8.75 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   2.02 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/PostCard-lKFr_KTu.js           \u001B[39m\u001B[1m\u001B[2m  9.49 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   2.37 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/SettingsPage-f13R8J_z.js       \u001B[39m\u001B[1m\u001B[2m  9.59 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   2.03 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/ProfilePage-B1C6eHIo.js        \u001B[39m\u001B[1m\u001B[2m 12.48 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   2.33 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/ExplorePage-WAEke4ox.js        \u001B[39m\u001B[1m\u001B[2m 13.32 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   2.62 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/PostPage-DSOCtPYi.js           \u001B[39m\u001B[1m\u001B[2m 19.02 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   3.82 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/SiteShell-CmAnkLWh.js          \u001B[39m\u001B[1m\u001B[2m 33.24 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   7.11 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/AuthPage-Civ6vVjc.js           \u001B[39m\u001B[1m\u001B[2m 47.25 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  15.56 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/index-dEnNzjIN.js              \u001B[39m\u001B[1m\u001B[2m 55.05 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  12.69 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/EditorPage-ljb1IHye.js         \u001B[39m\u001B[1m\u001B[2m355.12 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 112.17 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/index-DxUIjzP3.js              \u001B[39m\u001B[1m\u001B[2m483.16 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 151.59 kB\u001B[22m\r\n\u001B[32m\u2713 built in 2.73s\u001B[39m\r\n",
+        "durationMs": 5499
+      },
+      {
+        "name": "client-lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "",
+        "durationMs": 1476
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E @inkwell/client@1.0.0 test\r\n\u003E vitest run --environment jsdom\r\n\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mC:/Users/Lenovo/Downloads/inkwell-final/inkwell/client\u001B[39m\r\n\r\n \u001B[32m\u2713\u001B[39m src/components/ErrorBoundary.test.tsx \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 62\u001B[2mms\u001B[22m\u001B[39m\r\n\u001B[90mstderr\u001B[2m | src/components/PostCard.test.tsx\u001B[2m \u003E \u001B[22m\u001B[2mPostCard\u001B[2m \u003E \u001B[22m\u001B[2mrenders the story title and writer\r\n\u001B[22m\u001B[39m\u26A0\uFE0F React Router Future Flag Warning: React Router will begin wrapping state updates in \u0060React.startTransition\u0060 in v7. You can use the \u0060v7_startTransition\u0060 future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.\r\n\u26A0\uFE0F React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the \u0060v7_relativeSplatPath\u0060 future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.\r\n\r\n \u001B[32m\u2713\u001B[39m src/components/PostCard.test.tsx \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 25\u001B[2mms\u001B[22m\u001B[39m\r\n\u001B[90mstderr\u001B[2m | src/pages/AuthPage.test.tsx\u001B[2m \u003E \u001B[22m\u001B[2mAuthPage\u001B[2m \u003E \u001B[22m\u001B[2mloads the login screen and shared validation schemas\r\n\u001B[22m\u001B[39m\u26A0\uFE0F React Router Future Flag Warning: React Router will begin wrapping state updates in \u0060React.startTransition\u0060 in v7. You can use the \u0060v7_startTransition\u0060 future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.\r\n\u26A0\uFE0F React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the \u0060v7_relativeSplatPath\u0060 future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.\r\n\r\n \u001B[32m\u2713\u001B[39m src/pages/AuthPage.test.tsx \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 54\u001B[2mms\u001B[22m\u001B[39m\r\n\u001B[90mstderr\u001B[2m | src/pages/ExplorePage.test.tsx\u001B[2m \u003E \u001B[22m\u001B[2mExplorePage\u001B[2m \u003E \u001B[22m\u001B[2mrenders the featured story from the feed without crashing\r\n\u001B[22m\u001B[39m\u26A0\uFE0F React Router Future Flag Warning: React Router will begin wrapping state updates in \u0060React.startTransition\u0060 in v7. You can use the \u0060v7_startTransition\u0060 future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.\r\n\u26A0\uFE0F React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the \u0060v7_relativeSplatPath\u0060 future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.\r\n\r\n \u001B[32m\u2713\u001B[39m src/pages/ExplorePage.test.tsx \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 123\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m4 passed\u001B[39m\u001B[22m\u001B[90m (4)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m4 passed\u001B[39m\u001B[22m\u001B[90m (4)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 02:47:36\r\n\u001B[2m   Duration \u001B[22m 1.55s\u001B[2m (transform 162ms, setup 0ms, collect 1.11s, tests 263ms, environment 2.01s, prepare 268ms)\u001B[22m\r\n\r\n",
+        "durationMs": 2332,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 4,
+          "testsPassed": 4,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "login-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\n  \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n  \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\u003Cmeta charset=\u0022UTF-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022/\u003E\u003Cmeta name=\u0022theme-color\u0022 content=\u0022#f8f7f3\u0022/\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022A quieter place for thoughtful writing.\u0022/\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022/\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin/\u003E\u003Clink href=\u0022https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700\u0026family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600\u0026display=swap\u0022 rel=\u0022stylesheet\u0022/\u003E\u003Ctitle\u003EInkwell \u2014 A quieter place to write\u003C/title\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\u003Cscript type=\u0022module\u0022 src=\u0022/src/main.tsx\u0022\u003E\u003C/script\u003E\u003C/body\u003E\u003C/html\u003E\n",
+        "durationMs": 29
+      }
+    ],
+    "executions": [
+      {
+        "source": "client-build",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\Lenovo\\Downloads\\inkwell-final\\inkwell\\client",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "client-lint",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npx.CMD",
+        "args": [
+          "eslint",
+          "src"
+        ],
+        "cwd": "C:\\Users\\Lenovo\\Downloads\\inkwell-final\\inkwell\\client",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\Lenovo\\Downloads\\inkwell-final\\inkwell\\client",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "login-route-serves",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "5174"
+        ],
+        "cwd": "C:\\Users\\Lenovo\\Downloads\\inkwell-final\\inkwell\\client",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
